@@ -2,212 +2,167 @@
   <defs>
     <linearGradient id="h-bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#FFFFFF"/>
-      <stop offset="100%" stop-color="#F7F7F8"/>
+      <stop offset="100%" stop-color="#F8FAFC"/>
     </linearGradient>
-    <radialGradient id="h-halo" cx="0.16" cy="0.46" r="0.34">
-      <stop offset="0%" stop-color="#09090B" stop-opacity="0.03"/>
-      <stop offset="100%" stop-color="#F7F7F8" stop-opacity="0"/>
+    <radialGradient id="h-halo" cx="0.16" cy="0.46" r="0.36">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#F8FAFC" stop-opacity="0"/>
     </radialGradient>
     
-    <linearGradient id="hb-bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0A0A0D"/>
-      <stop offset="100%" stop-color="#060608"/>
-    </linearGradient>
-    <linearGradient id="hb-b1-main" x1="0.1" y1="0" x2="0.9" y2="1">
+    <linearGradient id="hkv-bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#FFFFFF"/>
-      <stop offset="100%" stop-color="#E8E8EC"/>
+      <stop offset="100%" stop-color="#F8FAFC"/>
     </linearGradient>
-    <linearGradient id="hb-b1-fold" x1="0" y1="1" x2="1" y2="0">
-      <stop offset="0%" stop-color="#9CA3AF"/>
-      <stop offset="55%" stop-color="#D4D4DA"/>
-      <stop offset="100%" stop-color="#9CA3AF"/>
+    <linearGradient id="hkv-stem" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0%" stop-color="#0B1D4A"/>
+      <stop offset="100%" stop-color="#153685"/>
     </linearGradient>
-    <linearGradient id="hb-b2-main" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#D8D8DF"/>
-      <stop offset="55%" stop-color="#9A9AA6"/>
-      <stop offset="100%" stop-color="#D8D8DF"/>
+    <linearGradient id="hkv-arm" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#13327C"/>
+      <stop offset="100%" stop-color="#1D4ED8"/>
     </linearGradient>
-    <linearGradient id="hb-b2-fold" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#B8B8C2"/>
-      <stop offset="100%" stop-color="#71717A"/>
+    <linearGradient id="hkv-v" x1="0" y1="0.8" x2="1" y2="0">
+      <stop offset="0%" stop-color="#102A63"/>
+      <stop offset="52%" stop-color="#1D4ED8"/>
+      <stop offset="100%" stop-color="#2563EB"/>
     </linearGradient>
-    <filter id="hb-redglow" x="-80%" y="-80%" width="260%" height="260%">
-      <feGaussianBlur stdDeviation="2.6" result="b"/>
-      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-    <clipPath id="hb-frame-clip"><rect width="240" height="240" rx="52"/></clipPath>
+    <linearGradient id="hkv-fold" x1="0" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#0EA5E9"/>
+    </linearGradient>
     
     <style>
-      /* 9s ultra-restrained industrial precision cycle:
-         0-28%  Mode 01: AI CORE (Locked Apex — iconic static signature)
-         34-58% Mode 02: OPEN SOURCE (Precision Shear along exact 2:1 cut axis, revealing optical reticle)
-         66-90% Mode 03: CUSTOM FORGE (Tight Monolith Lock + Leica red precision square + corner registration)
+      /* 9s refined Apple/Stripe kinetic loop:
+         0-28%  Mode 01: AI CORE (Unified KV Ligature — iconic static lockup + subtle azure breath)
+         35-58% Mode 02: OPEN SOURCE (Modular Split — V smoothly uncouples +8px revealing open bridge)
+         67-90% Mode 03: CUSTOM FORGE (Precision Lock — snaps tight with Swiss registration ticks)
       */
-      .kb-b1 { animation: bladeOne 9s cubic-bezier(0.76, 0, 0.24, 1) infinite; }
-      .kb-b2 { animation: bladeTwo 9s cubic-bezier(0.76, 0, 0.24, 1) infinite; }
-      .kb-reticle { animation: reticleShow 9s ease-in-out infinite; }
-      .kb-reg { animation: regShow 9s ease-in-out infinite; }
-      .kb-dot-c { transform-box: fill-box; transform-origin: center; animation: dotCircle 9s ease-in-out infinite; }
-      .kb-dot-s { transform-box: fill-box; transform-origin: center; animation: dotSquare 9s ease-in-out infinite; }
+      .kv-k { animation: kMove 9s cubic-bezier(0.76, 0, 0.24, 1) infinite; }
+      .kv-v { animation: vMove 9s cubic-bezier(0.76, 0, 0.24, 1) infinite; }
+      .kv-fold { transform-box: fill-box; transform-origin: center; animation: foldMove 9s cubic-bezier(0.76, 0, 0.24, 1) infinite; }
+      .kv-oss-guide { animation: ossGuide 9s ease-in-out infinite; }
+      .kv-forge-guide { animation: forgeGuide 9s ease-in-out infinite; }
 
-      @keyframes bladeOne {
-        0%, 27%, 96%, 100% { transform: translate(0px, 0px); }
-        35%, 58% { transform: translate(-5.5px, -9.5px); }
-        67%, 90% { transform: translate(2.8px, 1.8px); }
+      @keyframes kMove {
+        0%, 28%, 67%, 100% { transform: translate(0px, 0px); }
+        36%, 58% { transform: translate(-4px, 0px); }
       }
-      @keyframes bladeTwo {
-        0%, 27%, 96%, 100% { transform: translate(0px, 0px); }
-        35%, 58% { transform: translate(5.5px, 9.5px); }
-        67%, 90% { transform: translate(-2.8px, -1.8px); }
+      @keyframes vMove {
+        0%, 28%, 67%, 100% { transform: translate(0px, 0px); }
+        36%, 58% { transform: translate(9px, 0px); }
       }
-      @keyframes reticleShow {
-        0%, 29%, 63%, 100% { opacity: 0; }
-        37%, 56% { opacity: 0.85; }
+      @keyframes foldMove {
+        0%, 28%, 67%, 100% { transform: translate(0px, 0px) scale(1); }
+        14% { transform: translate(0px, 0px) scale(1.06); }
+        36%, 58% { transform: translate(3px, 0px) scale(1.04); }
       }
-      @keyframes regShow {
-        0%, 61%, 95%, 100% { opacity: 0; }
-        69%, 89% { opacity: 0.85; }
+      @keyframes ossGuide {
+        0%, 30%, 64%, 100% { opacity: 0; }
+        38%, 56% { opacity: 0.85; }
       }
-      @keyframes dotCircle {
-        0%, 27%, 62%, 96%, 100% { opacity: 1; transform: scale(1); }
-        14% { opacity: 1; transform: scale(1.18); }
-        67%, 90% { opacity: 0; transform: scale(0.7); }
-      }
-      @keyframes dotSquare {
-        0%, 62%, 96%, 100% { opacity: 0; transform: scale(0.7) rotate(45deg); }
-        68%, 90% { opacity: 1; transform: scale(1) rotate(0deg); }
+      @keyframes forgeGuide {
+        0%, 62%, 95%, 100% { opacity: 0; }
+        70%, 89% { opacity: 0.82; }
       }
       @media (prefers-reduced-motion: reduce) {
-        .kb-b1, .kb-b2, .kb-reticle, .kb-reg, .kb-dot-c, .kb-dot-s { animation: none !important; }
-        .kb-dot-c { opacity: 1; }
-        .kb-dot-s, .kb-reticle, .kb-reg { opacity: 0; }
+        .kv-k, .kv-v, .kv-fold, .kv-oss-guide, .kv-forge-guide { animation: none !important; }
+        .kv-oss-guide, .kv-forge-guide { opacity: 0; }
       }
     
       .st-1 { animation: st1 9s ease-in-out infinite; }
       .st-2 { animation: st2 9s ease-in-out infinite; }
       .st-3 { animation: st3 9s ease-in-out infinite; }
-      .dial-spin { transform-origin: 184px 172px; animation: dialRot 36s linear infinite; }
       @keyframes st1 { 0%, 27%, 96%, 100% { opacity: 1; } 31%, 92% { opacity: 0; } }
       @keyframes st2 { 0%, 30%, 62%, 100% { opacity: 0; } 34%, 58% { opacity: 1; } }
       @keyframes st3 { 0%, 63%, 96%, 100% { opacity: 0; } 67%, 91% { opacity: 1; } }
-      @keyframes dialRot { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
       @media (prefers-reduced-motion: reduce) {
         .st-1 { animation: none !important; opacity: 1; }
-        .st-2, .st-3, .dial-spin { animation: none !important; opacity: 0; }
+        .st-2, .st-3 { animation: none !important; opacity: 0; }
       }
     </style>
   </defs>
 
-  <rect x="1" y="1" width="1278" height="382" rx="18" fill="url(#h-bg)" stroke="#E4E4E7" stroke-width="1.2"/>
-  <rect x="1" y="1" width="1278" height="382" rx="18" fill="url(#h-halo)"/>
+  <rect x="1" y="1" width="1278" height="382" rx="20" fill="url(#h-bg)" stroke="#E2E8F0" stroke-width="1.2"/>
+  <rect x="1" y="1" width="1278" height="382" rx="20" fill="url(#h-halo)"/>
 
-  <!-- Precision architectural background grid -->
-  <g stroke="#09090B" stroke-opacity="0.035" stroke-width="1">
+  <g stroke="#0F172A" stroke-opacity="0.035" stroke-width="1">
     <line x1="64" y1="12" x2="64" y2="372"/><line x1="128" y1="12" x2="128" y2="372"/><line x1="192" y1="12" x2="192" y2="372"/><line x1="256" y1="12" x2="256" y2="372"/><line x1="320" y1="12" x2="320" y2="372"/><line x1="384" y1="12" x2="384" y2="372"/><line x1="448" y1="12" x2="448" y2="372"/><line x1="512" y1="12" x2="512" y2="372"/><line x1="576" y1="12" x2="576" y2="372"/><line x1="640" y1="12" x2="640" y2="372"/><line x1="704" y1="12" x2="704" y2="372"/><line x1="768" y1="12" x2="768" y2="372"/><line x1="832" y1="12" x2="832" y2="372"/><line x1="896" y1="12" x2="896" y2="372"/><line x1="960" y1="12" x2="960" y2="372"/><line x1="1024" y1="12" x2="1024" y2="372"/><line x1="1088" y1="12" x2="1088" y2="372"/><line x1="1152" y1="12" x2="1152" y2="372"/><line x1="1216" y1="12" x2="1216" y2="372"/>
     <line x1="12" y1="64" x2="1268" y2="64"/><line x1="12" y1="128" x2="1268" y2="128"/><line x1="12" y1="192" x2="1268" y2="192"/><line x1="12" y1="256" x2="1268" y2="256"/><line x1="12" y1="320" x2="1268" y2="320"/>
   </g>
-  <g stroke="#A1A1AA" stroke-width="1.3" fill="none" opacity="0.75">
-    <path d="M 16 30 L 16 16 L 30 16"/>
-    <path d="M 1250 16 L 1264 16 L 1264 30"/>
-    <path d="M 16 354 L 16 368 L 30 368"/>
-    <path d="M 1250 368 L 1264 368 L 1264 354"/>
-  </g>
 
-  <!-- Precision optical rangefinder dial around logo -->
-  <g class="dial-spin">
-    <circle cx="184" cy="172" r="127" fill="none" stroke="#D4D4D8" stroke-width="1" stroke-dasharray="2 10"/>
-    <rect x="182" y="43" width="4" height="4" fill="#D90012"/>
-    <rect x="182" y="297" width="4" height="4" fill="#A1A1AA"/>
-  </g>
-
-  <!-- Left Animated Impossible Blade Mark (always crisp dark precision module) -->
+  <!-- Left Animated Golden KV Ligature Badge -->
   <g transform="translate(64, 52)">
-    <rect x="2" y="2" width="236" height="236" rx="44" fill="url(#hb-bg)" stroke="#282830" stroke-width="1.6"/>
+    <rect x="2" y="2" width="236" height="236" rx="48" fill="#FFFFFF" stroke="#DBEAFE" stroke-width="1.6"/>
     
-  <!-- Precision optical calibration hairlines revealed in Mode 02 (Open Source Shear) -->
-  <g class="kb-reticle" stroke="#52525B" stroke-width="1" stroke-linecap="square" fill="none">
-    <line x1="120" y1="88" x2="120" y2="108"/>
-    <line x1="120" y1="132" x2="120" y2="152"/>
-    <line x1="88" y1="120" x2="108" y2="120"/>
-    <line x1="132" y1="120" x2="152" y2="120"/>
-    <circle cx="120" cy="120" r="17" stroke-dasharray="2 4"/>
+  <!-- Mode 02 (Open Source Modular Split): clean horizontal calibration bridge -->
+  <g class="kv-oss-guide" stroke="#1D4ED8" stroke-width="1.35" stroke-dasharray="3 4" fill="none">
+    <line x1="80" y1="130.5" x2="116" y2="130.5"/>
   </g>
-  <!-- Industrial corner registration ticks revealed in Mode 03 (Custom Forge Lock) -->
-  <g class="kb-reg" stroke="#52525B" stroke-width="1.4" stroke-linecap="square" fill="none">
-    <path d="M 42 56 L 42 42 L 56 42"/>
-    <path d="M 184 42 L 198 42 L 198 56"/>
-    <path d="M 42 184 L 42 198 L 56 198"/>
-    <path d="M 184 198 L 198 198 L 198 184"/>
+  <!-- Mode 03 (Custom Forge Precision Blueprint): registration ticks & baseline -->
+  <g class="kv-forge-guide" stroke="#94A3B8" stroke-width="1.25" fill="none">
+    <path d="M 40 42 H 52 M 40 42 V 54 M 200 42 H 188 M 200 42 V 54"/>
+    <path d="M 40 198 H 52 M 40 198 V 186 M 200 198 H 188 M 200 198 V 186"/>
+    <line x1="50" y1="196" x2="192" y2="196" stroke-dasharray="2 4" stroke="#1D4ED8" stroke-opacity="0.5"/>
   </g>
-  <!-- Blade 1: Upper-Left Optical White Folded Wing -->
-  <g class="kb-b1">
-    <polygon points="60,166 96,166 113,131 94.5,131" fill="url(#hb-b1-fold)"/>
-    <polygon points="152,42 78,104 60,166 112,113" fill="url(#hb-b1-main)"/>
-    <polyline points="60,166 112,113" fill="none" stroke="#FFFFFF" stroke-opacity="0.75" stroke-width="1.15"/>
-    <line x1="152" y1="42" x2="78" y2="104" stroke="#FFFFFF" stroke-opacity="0.75" stroke-width="1"/>
+  <!-- K Unified Architectural Spine + Diagonal Sweep (zero seam) -->
+  <g class="kv-k">
+    <path d="M 50 54 H 73 V 113 L 118 54 H 146 L 73 150 V 186 H 50 Z" fill="url(#hkv-arm)"/>
   </g>
-
-  <!-- Blade 2: Lower-Right Cool Brushed Platinum Folded Wing -->
-  <g class="kb-b2">
-    <polygon points="180,74 144,74 127,109 145.5,109" fill="url(#hb-b2-fold)"/>
-    <polygon points="88,198 162,136 180,74 128,127" fill="url(#hb-b2-main)"/>
-    <polyline points="180,74 128,127" fill="none" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="1.15"/>
-    <line x1="180" y1="74" x2="162" y2="136" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="0.9"/>
+  <!-- Luminous Ice-Azure Fold Facet -->
+  <g class="kv-fold">
+    <path d="M 102 112 L 102 153 L 88 130.5 Z" fill="url(#hkv-fold)"/>
   </g>
-
-  <!-- Leica Vermilion Precision Calibration Focal Point -->
-  <g filter="url(#hb-redglow)">
-    <circle class="kb-dot-c" cx="120" cy="120" r="4.4" fill="#E60012"/>
-    <rect class="kb-dot-s" x="115.8" y="115.8" width="8.4" height="8.4" rx="1" fill="#E60012"/>
+  <!-- Soaring V Wing -->
+  <g class="kv-v">
+    <path d="M 102 112 L 128 154 Q 131.5 159.5 134.5 153.5 L 168 54 H 192 L 149 173 Q 144 186 132 186 H 129 Q 119 186 114 172.3 L 102 153 Z" fill="url(#hkv-v)"/>
   </g>
   </g>
 
-  <!-- Live synced precision mode indicator pill under logo -->
-  <g transform="translate(72, 320)" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">
-    <rect width="224" height="28" rx="6" fill="#F4F4F5" stroke="#D4D4D8" stroke-width="1"/>
-    <rect x="12" y="10.5" width="7" height="7" rx="1" fill="#D90012"/>
-    <g class="st-1"><text x="122" y="18" text-anchor="middle" font-size="11" font-weight="700" letter-spacing="0.9" fill="#09090B">01 // AI CORE · APEX</text></g>
-    <g class="st-2"><text x="122" y="18" text-anchor="middle" font-size="11" font-weight="700" letter-spacing="0.9" fill="#09090B">02 // OPEN SOURCE · SHEAR</text></g>
-    <g class="st-3"><text x="122" y="18" text-anchor="middle" font-size="11" font-weight="700" letter-spacing="0.9" fill="#09090B">03 // CUSTOM FORGE · LOCK</text></g>
+  <!-- Live synced state indicator pill under logo -->
+  <g transform="translate(72, 318)" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">
+    <rect width="224" height="28" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+    <circle cx="18" cy="14" r="3.8" fill="#0284C7"/>
+    <g class="st-1"><text x="122" y="18" text-anchor="middle" font-size="10.8" font-weight="700" letter-spacing="0.8" fill="#0B1D4A">01 // AI CORE · UNIFIED</text></g>
+    <g class="st-2"><text x="122" y="18" text-anchor="middle" font-size="10.8" font-weight="700" letter-spacing="0.8" fill="#0284C7">02 // OPEN SOURCE · MODULAR</text></g>
+    <g class="st-3"><text x="122" y="18" text-anchor="middle" font-size="10.8" font-weight="700" letter-spacing="0.8" fill="#1D4ED8">03 // CUSTOM FORGE · SPEC</text></g>
   </g>
 
   <!-- Right Identity & Positioning Copy -->
   <g font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
-    <rect x="368" y="54" width="412" height="30" rx="6" fill="#F4F4F5" stroke="#D4D4D8" stroke-width="1"/>
-    <rect x="382" y="65.5" width="7" height="7" rx="1" fill="#D90012"/>
-    <text x="400" y="73.5" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.4" fill="#71717A">KVERONA LLC · SHERIDAN, WY · UNITED STATES</text>
+    <rect x="368" y="54" width="412" height="30" rx="15" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+    <circle cx="386" cy="69" r="4" fill="#1D4ED8"/>
+    <text x="400" y="73.5" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.4" fill="#64748B">KVERONA LLC · SHERIDAN, WY · UNITED STATES</text>
 
-    <!-- KVERONA LLC Wordmark -->
-    <text x="364" y="176" font-size="90" letter-spacing="1">
-      <tspan font-weight="800" fill="#09090B">KVER</tspan><tspan font-weight="200" fill="#71717A">ONA</tspan>
+    <text x="364" y="176" font-size="90" letter-spacing="0.5">
+      <tspan font-weight="800" fill="#0B1D4A">KVER</tspan><tspan font-weight="300" fill="#1D4ED8">ONA</tspan>
     </text>
-    <g transform="translate(804, 114)">
-      <rect width="54" height="26" rx="5" fill="#F4F4F5" stroke="#D4D4D8" stroke-width="1"/>
-      <text x="27" y="17.5" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.4" fill="#09090B">LLC</text>
+    <g transform="translate(800, 114)">
+      <rect width="54" height="26" rx="7" fill="#EFF6FF" stroke="#1D4ED8" stroke-opacity="0.35" stroke-width="1"/>
+      <text x="27" y="17.5" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.4" fill="#1D4ED8">LLC</text>
     </g>
 
-    <text x="368" y="226" font-size="26.5" font-weight="700" fill="#09090B">AI Infrastructure  ·  Open Source  ·  Custom Software</text>
-    <text x="368" y="264" font-size="17" font-weight="400" fill="#3F3F46">Practical software. Beautifully done. — Agentic developer tools &amp; bespoke digital systems</text>
+    <text x="368" y="226" font-size="26.5" font-weight="700" fill="#0F172A">AI Infrastructure  ·  Open Source  ·  Custom Software</text>
+    <text x="368" y="264" font-size="17" font-weight="400" fill="#334155">Practical software. Beautifully done. — Agentic developer tools &amp; bespoke digital systems</text>
     
     <g transform="translate(368, 298)">
-      <rect width="196" height="34" rx="6" fill="#F4F4F5" stroke="#D4D4D8" stroke-opacity="1" stroke-width="1.1"/>
-      <text x="14" y="21.5" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#71717A">01</text>
-      <text x="38" y="21.5" font-size="13" font-weight="600" fill="#18181B">Multi-Agent Tooling</text>
+      <rect width="196" height="34" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.1"/>
+      <text x="14" y="21.5" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#0284C7">01</text>
+      <text x="38" y="21.5" font-size="13" font-weight="600" fill="#0F172A">Multi-Agent Tooling</text>
     </g>
     <g transform="translate(576, 298)">
-      <rect width="214" height="34" rx="6" fill="#F4F4F5" stroke="#D4D4D8" stroke-opacity="1" stroke-width="1.1"/>
-      <text x="14" y="21.5" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#71717A">02</text>
-      <text x="38" y="21.5" font-size="13" font-weight="600" fill="#18181B">Rust · Go · TS · Python</text>
+      <rect width="214" height="34" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.1"/>
+      <text x="14" y="21.5" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#0284C7">02</text>
+      <text x="38" y="21.5" font-size="13" font-weight="600" fill="#0F172A">Rust · Go · TS · Python</text>
     </g>
     <g transform="translate(802, 298)">
-      <rect width="186" height="34" rx="6" fill="#F4F4F5" stroke="#D4D4D8" stroke-opacity="1" stroke-width="1.1"/>
-      <text x="14" y="21.5" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#71717A">03</text>
-      <text x="38" y="21.5" font-size="13" font-weight="600" fill="#18181B">Apache-2.0 &amp; MIT</text>
+      <rect width="186" height="34" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.1"/>
+      <text x="14" y="21.5" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#0284C7">03</text>
+      <text x="38" y="21.5" font-size="13" font-weight="600" fill="#0F172A">Apache-2.0 &amp; MIT</text>
     </g>
     <g transform="translate(1000, 298)">
-      <rect width="142" height="34" rx="6" fill="#F4F4F5" stroke="#D90012" stroke-opacity="0.65" stroke-width="1.1"/>
-      <text x="14" y="21.5" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#D90012">↗</text>
-      <text x="38" y="21.5" font-size="13" font-weight="600" fill="#18181B">kverona.us</text>
+      <rect width="142" height="34" rx="8" fill="#0B1D4A" stroke="#1D4ED8" stroke-width="1.1"/>
+      <text x="14" y="21.5" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#7DD3FC">↗</text>
+      <text x="38" y="21.5" font-size="13" font-weight="600" fill="#FFFFFF">kverona.us</text>
     </g>
   </g>
 </svg>

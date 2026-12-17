@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-labelledby="t d">
+  <title id="t">Kverona LLC — Avatar (Gallery White)</title>
+  <desc id="d">Full-bleed Gallery White Golden KV Ligature avatar for GitHub Organization</desc>
+  <defs>
+    <linearGradient id="kv-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F8FAFC"/>
+    </linearGradient>
+    <linearGradient id="kv-stem" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0%" stop-color="#0B1D4A"/>
+      <stop offset="100%" stop-color="#153685"/>
+    </linearGradient>
+    <linearGradient id="kv-arm" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#13327C"/>
+      <stop offset="100%" stop-color="#1D4ED8"/>
+    </linearGradient>
+    <linearGradient id="kv-v" x1="0" y1="0.8" x2="1" y2="0">
+      <stop offset="0%" stop-color="#102A63"/>
+      <stop offset="52%" stop-color="#1D4ED8"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+    <linearGradient id="kv-fold" x1="0" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#0EA5E9"/>
+    </linearGradient>
+  </defs>
+  <rect width="240" height="240" fill="url(#kv-bg)"/>
+
+  <!-- K Unified Architectural Spine + Diagonal Sweep (zero seam) -->
+  <g >
+    <path d="M 50 54 H 73 V 113 L 118 54 H 146 L 73 150 V 186 H 50 Z" fill="url(#kv-arm)"/>
+  </g>
+  <!-- Luminous Ice-Azure Fold Facet -->
+  <g >
+    <path d="M 102 112 L 102 153 L 88 130.5 Z" fill="url(#kv-fold)"/>
+  </g>
+  <!-- Soaring V Wing -->
+  <g >
+    <path d="M 102 112 L 128 154 Q 131.5 159.5 134.5 153.5 L 168 54 H 192 L 149 173 Q 144 186 132 186 H 129 Q 119 186 114 172.3 L 102 153 Z" fill="url(#kv-v)"/>
+  </g>
+</svg>

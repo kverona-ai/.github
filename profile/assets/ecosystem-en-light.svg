@@ -2,7 +2,7 @@
   <defs>
     <linearGradient id="ec-bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#FFFFFF"/>
-      <stop offset="100%" stop-color="#F7F7F8"/>
+      <stop offset="100%" stop-color="#F8FAFC"/>
     </linearGradient>
     <style>
       .flow-dash { animation: flowMove 1.4s linear infinite; }
@@ -10,71 +10,71 @@
       @media (prefers-reduced-motion: reduce) { .flow-dash { animation: none !important; } }
     </style>
   </defs>
-  <rect x="1" y="1" width="1278" height="336" rx="18" fill="url(#ec-bg)" stroke="#E4E4E7" stroke-width="1.2"/>
+  <rect x="1" y="1" width="1278" height="336" rx="20" fill="url(#ec-bg)" stroke="#E2E8F0" stroke-width="1.2"/>
   <g font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
-    <text x="28" y="34" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.6" fill="#D90012">■ AGENTIC ENGINEERING LOOP · THE KVERONA AI TOOLCHAIN</text>
-    <text x="28" y="62" font-size="19.5" font-weight="700" fill="#09090B">End-to-End Developer Infrastructure Built for the Multi-Agent Software Era</text>
+    <text x="28" y="34" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.6" fill="#1D4ED8">● AGENTIC ENGINEERING LOOP · THE KVERONA AI TOOLCHAIN</text>
+    <text x="28" y="62" font-size="19.5" font-weight="700" fill="#0F172A">End-to-End Developer Infrastructure Built for the Multi-Agent Software Era</text>
   </g>
   
   <g transform="translate(28, 88)">
-    <rect width="286" height="162" rx="14" fill="#FFFFFF" stroke="#D4D4D8" stroke-width="1.25"/>
-    <rect x="16" y="14" width="124" height="22" rx="5" fill="#F4F4F5" stroke="#D4D4D8" stroke-width="1"/>
-    <text x="78" y="29" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.2" font-weight="700" letter-spacing="0.9" fill="#3F3F46">01 // DISPATCH</text>
-    <rect x="259" y="20" width="8" height="8" rx="1" fill="#D90012"/>
+    <rect width="286" height="162" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.25"/>
+    <rect x="16" y="14" width="124" height="22" rx="6" fill="#EFF6FF" stroke="#1D4ED8" stroke-opacity="0.32" stroke-width="1"/>
+    <text x="78" y="29" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.2" font-weight="700" letter-spacing="0.9" fill="#1D4ED8">01 // DISPATCH</text>
+    <circle cx="263" cy="25" r="4.2" fill="#1D4ED8"/>
     <g font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
-      <text x="18" y="68" font-size="23" font-weight="800" fill="#09090B">Hufu</text>
-      <text x="18" y="92" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.2" font-weight="600" fill="#71717A">Rust · Apache-2.0</text>
-      <text x="18" y="122" font-size="13.5" font-weight="600" fill="#3F3F46">Pluggable multi-agent layer</text>
-      <text x="18" y="144" font-size="12.2" fill="#71717A">Codex · Claude · Antigravity · ACP</text>
+      <text x="18" y="68" font-size="23" font-weight="800" fill="#0F172A">Hufu</text>
+      <text x="18" y="92" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.2" font-weight="600" fill="#1D4ED8">Rust · Apache-2.0</text>
+      <text x="18" y="122" font-size="13.5" font-weight="600" fill="#334155">Pluggable multi-agent layer</text>
+      <text x="18" y="144" font-size="12.2" fill="#64748B">Codex · Claude · Antigravity · ACP</text>
     </g>
   </g>
   <g transform="translate(340, 88)">
-    <rect width="286" height="162" rx="14" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1.25"/>
-    <rect x="16" y="14" width="124" height="22" rx="5" fill="#F4F4F5" stroke="#D4D4D8" stroke-width="1"/>
-    <text x="78" y="29" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.2" font-weight="700" letter-spacing="0.9" fill="#3F3F46">02 // HANDOFF</text>
-    <rect x="259" y="20" width="8" height="8" rx="1" fill="#52525B"/>
+    <rect width="286" height="162" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.25"/>
+    <rect x="16" y="14" width="124" height="22" rx="6" fill="#EFF6FF" stroke="#0284C7" stroke-opacity="0.32" stroke-width="1"/>
+    <text x="78" y="29" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.2" font-weight="700" letter-spacing="0.9" fill="#0284C7">02 // HANDOFF</text>
+    <circle cx="263" cy="25" r="4.2" fill="#0284C7"/>
     <g font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
-      <text x="18" y="68" font-size="23" font-weight="800" fill="#09090B">Workroam</text>
-      <text x="18" y="92" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.2" font-weight="600" fill="#71717A">Rust · Apache-2.0</text>
-      <text x="18" y="122" font-size="13.5" font-weight="600" fill="#3F3F46">E2E-encrypted S3 sync</text>
-      <text x="18" y="144" font-size="12.2" fill="#71717A">Code · Rules · MCP &amp; Skills</text>
+      <text x="18" y="68" font-size="23" font-weight="800" fill="#0F172A">Workroam</text>
+      <text x="18" y="92" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.2" font-weight="600" fill="#0284C7">Rust · Apache-2.0</text>
+      <text x="18" y="122" font-size="13.5" font-weight="600" fill="#334155">E2E-encrypted S3 sync</text>
+      <text x="18" y="144" font-size="12.2" fill="#64748B">Code · Rules · MCP &amp; Skills</text>
     </g>
   </g>
   <g transform="translate(652, 88)">
-    <rect width="286" height="162" rx="14" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1.25"/>
-    <rect x="16" y="14" width="124" height="22" rx="5" fill="#F4F4F5" stroke="#D4D4D8" stroke-width="1"/>
-    <text x="78" y="29" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.2" font-weight="700" letter-spacing="0.9" fill="#3F3F46">03 // REVIEW</text>
-    <rect x="259" y="20" width="8" height="8" rx="1" fill="#52525B"/>
+    <rect width="286" height="162" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.25"/>
+    <rect x="16" y="14" width="124" height="22" rx="6" fill="#EFF6FF" stroke="#1D4ED8" stroke-opacity="0.32" stroke-width="1"/>
+    <text x="78" y="29" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.2" font-weight="700" letter-spacing="0.9" fill="#1D4ED8">03 // REVIEW</text>
+    <circle cx="263" cy="25" r="4.2" fill="#1D4ED8"/>
     <g font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
-      <text x="18" y="68" font-size="23" font-weight="800" fill="#09090B">Sluice</text>
-      <text x="18" y="92" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.2" font-weight="600" fill="#71717A">Rust · Apache-2.0</text>
-      <text x="18" y="122" font-size="13.5" font-weight="600" fill="#3F3F46">IDEA-grade Git workbench</text>
-      <text x="18" y="144" font-size="12.2" fill="#71717A">Agent commit badges · Line stage</text>
+      <text x="18" y="68" font-size="23" font-weight="800" fill="#0F172A">Sluice</text>
+      <text x="18" y="92" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.2" font-weight="600" fill="#1D4ED8">Rust · Apache-2.0</text>
+      <text x="18" y="122" font-size="13.5" font-weight="600" fill="#334155">IDEA-grade Git workbench</text>
+      <text x="18" y="144" font-size="12.2" fill="#64748B">Agent commit badges · Line stage</text>
     </g>
   </g>
   <g transform="translate(964, 88)">
-    <rect width="286" height="162" rx="14" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1.25"/>
-    <rect x="16" y="14" width="124" height="22" rx="5" fill="#F4F4F5" stroke="#D4D4D8" stroke-width="1"/>
-    <text x="78" y="29" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.2" font-weight="700" letter-spacing="0.9" fill="#3F3F46">04 // TELEMETRY</text>
-    <rect x="259" y="20" width="8" height="8" rx="1" fill="#52525B"/>
+    <rect width="286" height="162" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.25"/>
+    <rect x="16" y="14" width="124" height="22" rx="6" fill="#EFF6FF" stroke="#0284C7" stroke-opacity="0.32" stroke-width="1"/>
+    <text x="78" y="29" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.2" font-weight="700" letter-spacing="0.9" fill="#0284C7">04 // TELEMETRY</text>
+    <circle cx="263" cy="25" r="4.2" fill="#0284C7"/>
     <g font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
-      <text x="18" y="68" font-size="23" font-weight="800" fill="#09090B">AISearchView</text>
-      <text x="18" y="92" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.2" font-weight="600" fill="#71717A">Go · Next.js · MCP</text>
-      <text x="18" y="122" font-size="13.5" font-weight="600" fill="#3F3F46">GEO + SEO + ASO platform</text>
-      <text x="18" y="144" font-size="12.2" fill="#71717A">AI search visibility &amp; MCP loop</text>
+      <text x="18" y="68" font-size="23" font-weight="800" fill="#0F172A">AISearchView</text>
+      <text x="18" y="92" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.2" font-weight="600" fill="#0284C7">Go · Next.js · MCP</text>
+      <text x="18" y="122" font-size="13.5" font-weight="600" fill="#334155">GEO + SEO + ASO platform</text>
+      <text x="18" y="144" font-size="12.2" fill="#64748B">AI search visibility &amp; MCP loop</text>
     </g>
   </g>
   
-  <line x1="314" y1="169" x2="340" y2="169" stroke="#D90012" stroke-width="1.8" stroke-dasharray="4 4" class="flow-dash"/>
-  <polygon points="339,169 333,165 333,173" fill="#D90012"/>
-  <line x1="626" y1="169" x2="652" y2="169" stroke="#D90012" stroke-width="1.8" stroke-dasharray="4 4" class="flow-dash"/>
-  <polygon points="651,169 645,165 645,173" fill="#D90012"/>
-  <line x1="938" y1="169" x2="964" y2="169" stroke="#D90012" stroke-width="1.8" stroke-dasharray="4 4" class="flow-dash"/>
-  <polygon points="963,169 957,165 957,173" fill="#D90012"/>
+  <line x1="314" y1="169" x2="340" y2="169" stroke="#0284C7" stroke-width="2" stroke-dasharray="4 4" class="flow-dash"/>
+  <polygon points="339,169 333,165 333,173" fill="#0284C7"/>
+  <line x1="626" y1="169" x2="652" y2="169" stroke="#0284C7" stroke-width="2" stroke-dasharray="4 4" class="flow-dash"/>
+  <polygon points="651,169 645,165 645,173" fill="#0284C7"/>
+  <line x1="938" y1="169" x2="964" y2="169" stroke="#0284C7" stroke-width="2" stroke-dasharray="4 4" class="flow-dash"/>
+  <polygon points="963,169 957,165 957,173" fill="#0284C7"/>
   <g transform="translate(28, 270)">
-    <rect width="1224" height="44" rx="10" fill="#F4F4F5" stroke="#E4E4E7" stroke-width="1"/>
-    <text x="18" y="27" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.1" fill="#09090B">OPEN STANDARDS &amp; DISTRIBUTION</text>
-    <line x1="264" y1="12" x2="264" y2="32" stroke="#D4D4D8" stroke-width="1"/>
-    <text x="280" y="27" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.2" font-weight="500" fill="#3F3F46">Factors16 (MIT 16PF · PyPI/npm)  ·  ElecPrep (Verified IBEW/JATC Dataset)  ·  DSH Arc  ·  Homebrew &amp; Scoop</text>
+    <rect width="1224" height="44" rx="11" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="18" y="27" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.1" fill="#1D4ED8">OPEN STANDARDS &amp; DISTRIBUTION</text>
+    <line x1="264" y1="12" x2="264" y2="32" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="280" y="27" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.2" font-weight="500" fill="#334155">Factors16 (MIT 16PF · PyPI/npm)  ·  ElecPrep (Verified IBEW/JATC Dataset)  ·  DSH Arc  ·  Homebrew &amp; Scoop</text>
   </g>
 </svg>

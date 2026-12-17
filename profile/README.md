@@ -14,18 +14,18 @@
 
 <br>
 
-<a href="https://www.kverona.us/"><img alt="Website" src="https://img.shields.io/badge/Website-kverona.us-09090B?style=for-the-badge&labelColor=18181B&logo=safari&logoColor=white"></a>
-<a href="https://www.kverona.us/contact.html"><img alt="Free Consult" src="https://img.shields.io/badge/Free_Consult-48h_Proposal-E60012?style=for-the-badge&labelColor=18181B&logo=lightning&logoColor=white"></a>
-<a href="mailto:support@kverona.llc"><img alt="Email" src="https://img.shields.io/badge/Contact-support%40kverona.llc-27272A?style=for-the-badge&labelColor=09090B&logo=gmail&logoColor=white"></a>
-<a href="https://github.com/kverona-ai"><img alt="Open Source Licenses" src="https://img.shields.io/badge/Open_Source-Apache--2.0_%26_MIT-3F3F46?style=for-the-badge&labelColor=09090B&logo=opensourceinitiative&logoColor=white"></a>
+<a href="https://www.kverona.us/"><img alt="Website" src="https://img.shields.io/badge/Website-kverona.us-0B1D4A?style=for-the-badge&labelColor=1E293B&logo=safari&logoColor=white"></a>
+<a href="https://www.kverona.us/contact.html"><img alt="Free Consult" src="https://img.shields.io/badge/Free_Consult-48h_Proposal-1D4ED8?style=for-the-badge&labelColor=0B1D4A&logo=lightning&logoColor=white"></a>
+<a href="mailto:support@kverona.llc"><img alt="Email" src="https://img.shields.io/badge/Contact-support%40kverona.llc-0284C7?style=for-the-badge&labelColor=0F172A&logo=gmail&logoColor=white"></a>
+<a href="https://github.com/kverona-ai"><img alt="Open Source Licenses" src="https://img.shields.io/badge/Open_Source-Apache--2.0_%26_MIT-334155?style=for-the-badge&labelColor=0F172A&logo=opensourceinitiative&logoColor=white"></a>
 
 <br>
 
-<a href="https://github.com/kverona-ai"><img alt="Public Repositories" src="https://img.shields.io/badge/Public_Repos-9-09090B?style=flat-square&labelColor=18181B&logo=github&logoColor=white"></a>
-<a href="https://github.com/kverona-ai/hufu/releases/latest"><img alt="Hufu Latest Release" src="https://img.shields.io/github/v/release/kverona-ai/hufu?style=flat-square&label=Hufu&labelColor=18181B&color=E60012"></a>
-<a href="https://github.com/kverona-ai/workroam/releases/latest"><img alt="Workroam Latest Release" src="https://img.shields.io/github/v/release/kverona-ai/workroam?style=flat-square&label=Workroam&labelColor=18181B&color=3F3F46"></a>
-<a href="https://github.com/kverona-ai/factors16-scoring-spec/releases/latest"><img alt="Factors16 Spec Latest Release" src="https://img.shields.io/github/v/release/kverona-ai/factors16-scoring-spec?style=flat-square&label=Factors16%20Spec&labelColor=18181B&color=3F3F46"></a>
-<a href="https://github.com/kverona-ai/ibew-jatc-aptitude-dataset/releases/latest"><img alt="ElecPrep Dataset Latest Release" src="https://img.shields.io/github/v/release/kverona-ai/ibew-jatc-aptitude-dataset?style=flat-square&label=ElecPrep%20Data&labelColor=18181B&color=3F3F46"></a>
+<a href="https://github.com/kverona-ai"><img alt="Public Repositories" src="https://img.shields.io/badge/Public_Repos-9-0B1D4A?style=flat-square&labelColor=1E293B&logo=github&logoColor=white"></a>
+<a href="https://github.com/kverona-ai/hufu/releases/latest"><img alt="Hufu Latest Release" src="https://img.shields.io/github/v/release/kverona-ai/hufu?style=flat-square&label=Hufu&labelColor=0F172A&color=1D4ED8"></a>
+<a href="https://github.com/kverona-ai/workroam/releases/latest"><img alt="Workroam Latest Release" src="https://img.shields.io/github/v/release/kverona-ai/workroam?style=flat-square&label=Workroam&labelColor=0F172A&color=0284C7"></a>
+<a href="https://github.com/kverona-ai/factors16-scoring-spec/releases/latest"><img alt="Factors16 Spec Latest Release" src="https://img.shields.io/github/v/release/kverona-ai/factors16-scoring-spec?style=flat-square&label=Factors16%20Spec&labelColor=0F172A&color=334155"></a>
+<a href="https://github.com/kverona-ai/ibew-jatc-aptitude-dataset/releases/latest"><img alt="ElecPrep Dataset Latest Release" src="https://img.shields.io/github/v/release/kverona-ai/ibew-jatc-aptitude-dataset?style=flat-square&label=ElecPrep%20Data&labelColor=0F172A&color=334155"></a>
 
 </div>
 
@@ -61,10 +61,10 @@ Modern engineering teams run multiple AI coding agents across multiple machines.
 
 | Project | Stack & Live Status | What It Does |
 | :--- | :--- | :--- |
-| **[Hufu](https://github.com/kverona-ai/hufu)** | ![Rust](https://img.shields.io/badge/Rust-18181B?style=flat-square&logo=rust&logoColor=white) ![Stars](https://img.shields.io/github/stars/kverona-ai/hufu?style=flat-square&labelColor=18181B&color=E60012) ![Release](https://img.shields.io/github/v/release/kverona-ai/hufu?style=flat-square&labelColor=18181B&color=3F3F46) ![License](https://img.shields.io/badge/Apache--2.0-27272A?style=flat-square) | **Multi-agent dispatch layer with a pluggable commander.** Any agent plans and reviews; any other agent executes (Codex, Claude Code, Antigravity, Grok Build, Kimi Code & ACP). Prebuilt native binaries for 6 platforms. |
-| **[Workroam](https://github.com/kverona-ai/workroam)** | ![Rust](https://img.shields.io/badge/Rust-18181B?style=flat-square&logo=rust&logoColor=white) ![Stars](https://img.shields.io/github/stars/kverona-ai/workroam?style=flat-square&labelColor=18181B&color=52525B) ![Release](https://img.shields.io/github/v/release/kverona-ai/workroam?style=flat-square&labelColor=18181B&color=3F3F46) ![License](https://img.shields.io/badge/Apache--2.0-27272A?style=flat-square) | **Self-hosted workspace handoff for AI coding agents.** Sync projects, git state, rules, MCP configs, Skills & context over your own private S3 bucket — E2E encrypted, cross-platform (macOS / Windows / Linux). |
-| **[Sluice](https://github.com/kverona-ai/sluice)** | ![Rust](https://img.shields.io/badge/Rust-18181B?style=flat-square&logo=rust&logoColor=white) ![Stars](https://img.shields.io/github/stars/kverona-ai/sluice?style=flat-square&labelColor=18181B&color=52525B) ![License](https://img.shields.io/badge/Apache--2.0-27272A?style=flat-square) | **IDEA-grade GPU-rendered Git workbench for AI coding agents.** Visualized commit lanes with per-agent commit badges and checkbox line-by-line staging before code touches your history. |
-| **[DSH Arc](https://github.com/kverona-ai/dsh-arc)** | ![TypeScript](https://img.shields.io/badge/TypeScript-18181B?style=flat-square&logo=typescript&logoColor=white) ![Stars](https://img.shields.io/github/stars/kverona-ai/dsh-arc?style=flat-square&labelColor=18181B&color=52525B) | **Bilingual interactive architecture explorer for DeepSeek Harness.** Visualizes Cordis plugin trees, append-only session logs, capability seams, and event buses side-by-side with source code. |
+| **[Hufu](https://github.com/kverona-ai/hufu)** | ![Rust](https://img.shields.io/badge/Rust-0F172A?style=flat-square&logo=rust&logoColor=white) ![Stars](https://img.shields.io/github/stars/kverona-ai/hufu?style=flat-square&labelColor=0F172A&color=1D4ED8) ![Release](https://img.shields.io/github/v/release/kverona-ai/hufu?style=flat-square&labelColor=0F172A&color=0284C7) ![License](https://img.shields.io/badge/Apache--2.0-334155?style=flat-square) | **Multi-agent dispatch layer with a pluggable commander.** Any agent plans and reviews; any other agent executes (Codex, Claude Code, Antigravity, Grok Build, Kimi Code & ACP). Prebuilt native binaries for 6 platforms. |
+| **[Workroam](https://github.com/kverona-ai/workroam)** | ![Rust](https://img.shields.io/badge/Rust-0F172A?style=flat-square&logo=rust&logoColor=white) ![Stars](https://img.shields.io/github/stars/kverona-ai/workroam?style=flat-square&labelColor=0F172A&color=1D4ED8) ![Release](https://img.shields.io/github/v/release/kverona-ai/workroam?style=flat-square&labelColor=0F172A&color=0284C7) ![License](https://img.shields.io/badge/Apache--2.0-334155?style=flat-square) | **Self-hosted workspace handoff for AI coding agents.** Sync projects, git state, rules, MCP configs, Skills & context over your own private S3 bucket — E2E encrypted, cross-platform (macOS / Windows / Linux). |
+| **[Sluice](https://github.com/kverona-ai/sluice)** | ![Rust](https://img.shields.io/badge/Rust-0F172A?style=flat-square&logo=rust&logoColor=white) ![Stars](https://img.shields.io/github/stars/kverona-ai/sluice?style=flat-square&labelColor=0F172A&color=1D4ED8) ![License](https://img.shields.io/badge/Apache--2.0-334155?style=flat-square) | **IDEA-grade GPU-rendered Git workbench for AI coding agents.** Visualized commit lanes with per-agent commit badges and checkbox line-by-line staging before code touches your history. |
+| **[DSH Arc](https://github.com/kverona-ai/dsh-arc)** | ![TypeScript](https://img.shields.io/badge/TypeScript-0F172A?style=flat-square&logo=typescript&logoColor=white) ![Stars](https://img.shields.io/github/stars/kverona-ai/dsh-arc?style=flat-square&labelColor=0F172A&color=0284C7) | **Bilingual interactive architecture explorer for DeepSeek Harness.** Visualizes Cordis plugin trees, append-only session logs, capability seams, and event buses side-by-side with source code. |
 
 <details>
 <summary><strong>Quick Native Install (Homebrew &amp; Scoop Taps)</strong></summary>
@@ -109,16 +109,16 @@ Real telemetry synced automatically from the `kverona-ai` GitHub organization �
 
 ---
 
-## 04 // Industrial Brand Identity — The Impossible Blade
+## 04 // Dynamic Brand Identity — The Golden KV Ligature
 
-Our visual identity is engineered like optical hardware: **two razor-sharp folded blades framing a four-point negative-space singularity and a single Leica-red calibration pivot**. Static at a glance; calibrated across three precision mechanism states:
+Our visual identity fuses **`K` and `V` into one soaring architectural ligature** in Deep Royal Klein Blue (`#0B1D4A → #1D4ED8`) and Luminous Ice-Azure (`#38BDF8`) — static and unmistakable at a glance, dynamically adapting across three disciplined engineering states:
 
 <p align="center">
   <a href="https://github.com/kverona-ai/.github/tree/main/brand">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/brand-morph-en-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="./assets/brand-morph-en-light.svg">
-      <img alt="Kverona LLC — The Impossible Blade Industrial Identity System" src="./assets/brand-morph-en-dark.svg" width="100%">
+      <img alt="Kverona LLC — The Golden KV Ligature Dynamic Identity System" src="./assets/brand-morph-en-dark.svg" width="100%">
     </picture>
   </a>
 </p>
@@ -141,9 +141,9 @@ Need a custom SaaS product, AI business workflow, API integration, or cross-plat
 
 <div align="center">
 
-<a href="https://www.kverona.us/contact.html"><img alt="Book a Free Consult" src="https://img.shields.io/badge/Book_a_Free_Consult-kverona.us%2Fcontact-E60012?style=for-the-badge&labelColor=09090B&logo=calendly&logoColor=white"></a>
-<a href="https://www.kverona.us/pricing.html"><img alt="See Transparent Pricing" src="https://img.shields.io/badge/See_Pricing-From_%244%2C800-18181B?style=for-the-badge&labelColor=09090B&logo=stripe&logoColor=white"></a>
-<a href="https://www.kverona.us/portal.html"><img alt="Client Portal" src="https://img.shields.io/badge/Live_Client_Portal-Track_Milestones-27272A?style=for-the-badge&labelColor=09090B&logo=statuspage&logoColor=white"></a>
+<a href="https://www.kverona.us/contact.html"><img alt="Book a Free Consult" src="https://img.shields.io/badge/Book_a_Free_Consult-kverona.us%2Fcontact-1D4ED8?style=for-the-badge&labelColor=0B1D4A&logo=calendly&logoColor=white"></a>
+<a href="https://www.kverona.us/pricing.html"><img alt="See Transparent Pricing" src="https://img.shields.io/badge/See_Pricing-From_%244%2C800-0284C7?style=for-the-badge&labelColor=0F172A&logo=stripe&logoColor=white"></a>
+<a href="https://www.kverona.us/portal.html"><img alt="Client Portal" src="https://img.shields.io/badge/Live_Client_Portal-Track_Milestones-334155?style=for-the-badge&labelColor=0F172A&logo=statuspage&logoColor=white"></a>
 
 </div>
 
@@ -153,16 +153,16 @@ Need a custom SaaS product, AI business workflow, API integration, or cross-plat
 
 <div align="center">
 
-![Rust](https://img.shields.io/badge/Rust-09090B?style=flat-square&logo=rust&logoColor=white)
-![Go](https://img.shields.io/badge/Go-09090B?style=flat-square&logo=go&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-09090B?style=flat-square&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-09090B?style=flat-square&logo=python&logoColor=white)
-![Swift](https://img.shields.io/badge/Swift-09090B?style=flat-square&logo=swift&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-09090B?style=flat-square&logo=kotlin&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-09090B?style=flat-square&logo=nextdotjs&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-09090B?style=flat-square&logo=postgresql&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-09090B?style=flat-square&logo=cloudflare&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-09090B?style=flat-square&logo=docker&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-0B1D4A?style=flat-square&logo=rust&logoColor=white)
+![Go](https://img.shields.io/badge/Go-0B1D4A?style=flat-square&logo=go&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-0B1D4A?style=flat-square&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-0B1D4A?style=flat-square&logo=python&logoColor=white)
+![Swift](https://img.shields.io/badge/Swift-0B1D4A?style=flat-square&logo=swift&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-0B1D4A?style=flat-square&logo=kotlin&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-0B1D4A?style=flat-square&logo=nextdotjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0B1D4A?style=flat-square&logo=postgresql&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-0B1D4A?style=flat-square&logo=cloudflare&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-0B1D4A?style=flat-square&logo=docker&logoColor=white)
 
 </div>
 

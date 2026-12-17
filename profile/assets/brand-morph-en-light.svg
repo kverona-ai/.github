@@ -1,221 +1,180 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 268" width="1280" height="268" role="img" aria-label="Kverona Industrial Identity System">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 268" width="1280" height="268" role="img" aria-label="Kverona Dynamic Brand Identity">
   <defs>
     <linearGradient id="bm-bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#FFFFFF"/>
-      <stop offset="100%" stop-color="#F7F7F8"/>
+      <stop offset="100%" stop-color="#F8FAFC"/>
     </linearGradient>
     
     <linearGradient id="bm0-bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0A0A0D"/>
-      <stop offset="100%" stop-color="#060608"/>
-    </linearGradient>
-    <linearGradient id="bm0-b1-main" x1="0.1" y1="0" x2="0.9" y2="1">
       <stop offset="0%" stop-color="#FFFFFF"/>
-      <stop offset="100%" stop-color="#E8E8EC"/>
+      <stop offset="100%" stop-color="#F8FAFC"/>
     </linearGradient>
-    <linearGradient id="bm0-b1-fold" x1="0" y1="1" x2="1" y2="0">
-      <stop offset="0%" stop-color="#9CA3AF"/>
-      <stop offset="55%" stop-color="#D4D4DA"/>
-      <stop offset="100%" stop-color="#9CA3AF"/>
+    <linearGradient id="bm0-stem" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0%" stop-color="#0B1D4A"/>
+      <stop offset="100%" stop-color="#153685"/>
     </linearGradient>
-    <linearGradient id="bm0-b2-main" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#D8D8DF"/>
-      <stop offset="55%" stop-color="#9A9AA6"/>
-      <stop offset="100%" stop-color="#D8D8DF"/>
+    <linearGradient id="bm0-arm" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#13327C"/>
+      <stop offset="100%" stop-color="#1D4ED8"/>
     </linearGradient>
-    <linearGradient id="bm0-b2-fold" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#B8B8C2"/>
-      <stop offset="100%" stop-color="#71717A"/>
+    <linearGradient id="bm0-v" x1="0" y1="0.8" x2="1" y2="0">
+      <stop offset="0%" stop-color="#102A63"/>
+      <stop offset="52%" stop-color="#1D4ED8"/>
+      <stop offset="100%" stop-color="#2563EB"/>
     </linearGradient>
-    <filter id="bm0-redglow" x="-80%" y="-80%" width="260%" height="260%">
-      <feGaussianBlur stdDeviation="2.6" result="b"/>
-      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-    <clipPath id="bm0-frame-clip"><rect width="240" height="240" rx="52"/></clipPath>
+    <linearGradient id="bm0-fold" x1="0" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#0EA5E9"/>
+    </linearGradient>
     <linearGradient id="bm1-bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0A0A0D"/>
-      <stop offset="100%" stop-color="#060608"/>
-    </linearGradient>
-    <linearGradient id="bm1-b1-main" x1="0.1" y1="0" x2="0.9" y2="1">
       <stop offset="0%" stop-color="#FFFFFF"/>
-      <stop offset="100%" stop-color="#E8E8EC"/>
+      <stop offset="100%" stop-color="#F8FAFC"/>
     </linearGradient>
-    <linearGradient id="bm1-b1-fold" x1="0" y1="1" x2="1" y2="0">
-      <stop offset="0%" stop-color="#9CA3AF"/>
-      <stop offset="55%" stop-color="#D4D4DA"/>
-      <stop offset="100%" stop-color="#9CA3AF"/>
+    <linearGradient id="bm1-stem" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0%" stop-color="#0B1D4A"/>
+      <stop offset="100%" stop-color="#153685"/>
     </linearGradient>
-    <linearGradient id="bm1-b2-main" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#D8D8DF"/>
-      <stop offset="55%" stop-color="#9A9AA6"/>
-      <stop offset="100%" stop-color="#D8D8DF"/>
+    <linearGradient id="bm1-arm" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#13327C"/>
+      <stop offset="100%" stop-color="#1D4ED8"/>
     </linearGradient>
-    <linearGradient id="bm1-b2-fold" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#B8B8C2"/>
-      <stop offset="100%" stop-color="#71717A"/>
+    <linearGradient id="bm1-v" x1="0" y1="0.8" x2="1" y2="0">
+      <stop offset="0%" stop-color="#102A63"/>
+      <stop offset="52%" stop-color="#1D4ED8"/>
+      <stop offset="100%" stop-color="#2563EB"/>
     </linearGradient>
-    <filter id="bm1-redglow" x="-80%" y="-80%" width="260%" height="260%">
-      <feGaussianBlur stdDeviation="2.6" result="b"/>
-      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-    <clipPath id="bm1-frame-clip"><rect width="240" height="240" rx="52"/></clipPath>
+    <linearGradient id="bm1-fold" x1="0" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#0EA5E9"/>
+    </linearGradient>
     <linearGradient id="bm2-bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0A0A0D"/>
-      <stop offset="100%" stop-color="#060608"/>
-    </linearGradient>
-    <linearGradient id="bm2-b1-main" x1="0.1" y1="0" x2="0.9" y2="1">
       <stop offset="0%" stop-color="#FFFFFF"/>
-      <stop offset="100%" stop-color="#E8E8EC"/>
+      <stop offset="100%" stop-color="#F8FAFC"/>
     </linearGradient>
-    <linearGradient id="bm2-b1-fold" x1="0" y1="1" x2="1" y2="0">
-      <stop offset="0%" stop-color="#9CA3AF"/>
-      <stop offset="55%" stop-color="#D4D4DA"/>
-      <stop offset="100%" stop-color="#9CA3AF"/>
+    <linearGradient id="bm2-stem" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0%" stop-color="#0B1D4A"/>
+      <stop offset="100%" stop-color="#153685"/>
     </linearGradient>
-    <linearGradient id="bm2-b2-main" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#D8D8DF"/>
-      <stop offset="55%" stop-color="#9A9AA6"/>
-      <stop offset="100%" stop-color="#D8D8DF"/>
+    <linearGradient id="bm2-arm" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#13327C"/>
+      <stop offset="100%" stop-color="#1D4ED8"/>
     </linearGradient>
-    <linearGradient id="bm2-b2-fold" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#B8B8C2"/>
-      <stop offset="100%" stop-color="#71717A"/>
+    <linearGradient id="bm2-v" x1="0" y1="0.8" x2="1" y2="0">
+      <stop offset="0%" stop-color="#102A63"/>
+      <stop offset="52%" stop-color="#1D4ED8"/>
+      <stop offset="100%" stop-color="#2563EB"/>
     </linearGradient>
-    <filter id="bm2-redglow" x="-80%" y="-80%" width="260%" height="260%">
-      <feGaussianBlur stdDeviation="2.6" result="b"/>
-      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-    <clipPath id="bm2-frame-clip"><rect width="240" height="240" rx="52"/></clipPath>
+    <linearGradient id="bm2-fold" x1="0" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#0EA5E9"/>
+    </linearGradient>
   </defs>
-  <rect x="1" y="1" width="1278" height="266" rx="18" fill="url(#bm-bg)" stroke="#E4E4E7" stroke-width="1.2"/>
+  <rect x="1" y="1" width="1278" height="266" rx="20" fill="url(#bm-bg)" stroke="#E2E8F0" stroke-width="1.2"/>
   <g font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
-    <text x="28" y="34" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.6" fill="#D90012">■ INDUSTRIAL IDENTITY SYSTEM · THE IMPOSSIBLE BLADE</text>
-    <text x="28" y="62" font-size="19.5" font-weight="700" fill="#09090B">One Precision Blade. Three Calibrated States — Engineered Like Optical Hardware</text>
+    <text x="28" y="34" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.6" fill="#1D4ED8">● DYNAMIC IDENTITY SYSTEM · THE GOLDEN KV LIGATURE</text>
+    <text x="28" y="62" font-size="19.5" font-weight="700" fill="#0F172A">One Iconic KV Ligature. Three Adaptive States — Built to Scale Across Every Surface</text>
   </g>
   
   <g transform="translate(24, 82)">
-    <rect width="396" height="164" rx="14" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1.2"/>
-    <rect x="16" y="0.5" width="364" height="2.5" rx="1.25" fill="#09090B"/>
+    <rect width="396" height="164" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+    <rect x="16" y="0.5" width="364" height="2.8" rx="1.4" fill="#1D4ED8"/>
     <g transform="translate(18, 26) scale(0.47)">
-      <rect x="2" y="2" width="236" height="236" rx="46" fill="url(#bm0-bg)" stroke="#2A2A32" stroke-width="2.2"/>
+      <rect x="2" y="2" width="236" height="236" rx="48" fill="#FFFFFF" stroke="#DBEAFE" stroke-width="2.2"/>
       
-  <!-- Blade 1: Upper-Left Optical White Folded Wing -->
+  <!-- K Unified Architectural Spine + Diagonal Sweep (zero seam) -->
   <g >
-    <polygon points="60,166 96,166 113,131 94.5,131" fill="url(#bm0-b1-fold)"/>
-    <polygon points="152,42 78,104 60,166 112,113" fill="url(#bm0-b1-main)"/>
-    <polyline points="60,166 112,113" fill="none" stroke="#FFFFFF" stroke-opacity="0.75" stroke-width="1.15"/>
-    <line x1="152" y1="42" x2="78" y2="104" stroke="#FFFFFF" stroke-opacity="0.75" stroke-width="1"/>
+    <path d="M 50 54 H 73 V 113 L 118 54 H 146 L 73 150 V 186 H 50 Z" fill="url(#bm0-arm)"/>
   </g>
-
-  <!-- Blade 2: Lower-Right Cool Brushed Platinum Folded Wing -->
+  <!-- Luminous Ice-Azure Fold Facet -->
   <g >
-    <polygon points="180,74 144,74 127,109 145.5,109" fill="url(#bm0-b2-fold)"/>
-    <polygon points="88,198 162,136 180,74 128,127" fill="url(#bm0-b2-main)"/>
-    <polyline points="180,74 128,127" fill="none" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="1.15"/>
-    <line x1="180" y1="74" x2="162" y2="136" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="0.9"/>
+    <path d="M 102 112 L 102 153 L 88 130.5 Z" fill="url(#bm0-fold)"/>
   </g>
-  <circle cx="120" cy="120" r="4.4" fill="#E60012" filter="url(#bm0-redglow)"/>
+  <!-- Soaring V Wing -->
+  <g >
+    <path d="M 102 112 L 128 154 Q 131.5 159.5 134.5 153.5 L 168 54 H 192 L 149 173 Q 144 186 132 186 H 129 Q 119 186 114 172.3 L 102 153 Z" fill="url(#bm0-v)"/>
+  </g>
     </g>
     <g font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
-      <text x="148" y="42" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#71717A">LOCKED APEX</text>
-      <text x="148" y="68" font-size="18" font-weight="700" fill="#09090B">01 // AI Core</text>
-      <text x="148" y="96" font-size="12.5" fill="#3F3F46">Twin stealth blades · optical void</text>
-      <text x="148" y="116" font-size="11.8" fill="#71717A">Leica-red pivot for AI infra</text>
-      <!-- Hardware Palette Spec Swatches -->
-      <rect x="148" y="132" width="10" height="10" rx="2" fill="#070709" stroke="#D4D4D8" stroke-width="0.9"/>
-      <rect x="163" y="132" width="10" height="10" rx="2" fill="#FAFAFA" stroke="#D4D4D8" stroke-width="0.9"/>
-      <rect x="178" y="132" width="10" height="10" rx="2" fill="#A1A1AA"/>
-      <rect x="193" y="132" width="10" height="10" rx="2" fill="#D90012"/>
-      <text x="212" y="141" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#71717A">#070709 · #E60012</text>
+      <text x="148" y="42" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#1D4ED8">UNIFIED LIGATURE</text>
+      <text x="148" y="68" font-size="18" font-weight="700" fill="#0F172A">01 // AI Core</text>
+      <text x="148" y="96" font-size="12.5" fill="#334155">Fused K+V sweep · ice-azure fold</text>
+      <text x="148" y="116" font-size="11.8" fill="#64748B">Multi-agent orchestration core</text>
+      <circle cx="153" cy="137" r="4.8" fill="#0B1D4A" stroke="#CBD5E1" stroke-width="0.8"/>
+      <circle cx="168" cy="137" r="4.8" fill="#1D4ED8"/>
+      <circle cx="183" cy="137" r="4.8" fill="#38BDF8"/>
+      <text x="198" y="141" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#64748B">#0B1D4A · #38BDF8</text>
     </g>
   </g>
   <g transform="translate(442, 82)">
-    <rect width="396" height="164" rx="14" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1.2"/>
-    <rect x="16" y="0.5" width="364" height="2.5" rx="1.25" fill="#52525B"/>
+    <rect width="396" height="164" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+    <rect x="16" y="0.5" width="364" height="2.8" rx="1.4" fill="#0284C7"/>
     <g transform="translate(18, 26) scale(0.47)">
-      <rect x="2" y="2" width="236" height="236" rx="46" fill="url(#bm1-bg)" stroke="#2A2A32" stroke-width="2.2"/>
+      <rect x="2" y="2" width="236" height="236" rx="48" fill="#FFFFFF" stroke="#DBEAFE" stroke-width="2.2"/>
       
-  <g stroke="#52525B" stroke-opacity="0.85" stroke-width="1" stroke-linecap="square" fill="none">
-    <line x1="120" y1="86" x2="120" y2="107"/>
-    <line x1="120" y1="133" x2="120" y2="154"/>
-    <line x1="86" y1="120" x2="107" y2="120"/>
-    <line x1="133" y1="120" x2="154" y2="120"/>
-    <circle cx="120" cy="120" r="18" stroke-dasharray="2 4"/>
+  <g stroke="#1D4ED8" stroke-opacity="0.7" stroke-width="1.35" stroke-dasharray="3 4" fill="none">
+    <line x1="80" y1="130.5" x2="116" y2="130.5"/>
   </g>
-  <!-- Blade 1: Upper-Left Optical White Folded Wing -->
-  <g transform="translate(-5.5, -9.5)">
-    <polygon points="60,166 96,166 113,131 94.5,131" fill="url(#bm1-b1-fold)"/>
-    <polygon points="152,42 78,104 60,166 112,113" fill="url(#bm1-b1-main)"/>
-    <polyline points="60,166 112,113" fill="none" stroke="#FFFFFF" stroke-opacity="0.75" stroke-width="1.15"/>
-    <line x1="152" y1="42" x2="78" y2="104" stroke="#FFFFFF" stroke-opacity="0.75" stroke-width="1"/>
+  <!-- K Unified Architectural Spine + Diagonal Sweep (zero seam) -->
+  <g transform="translate(-5, 0)">
+    <path d="M 50 54 H 73 V 113 L 118 54 H 146 L 73 150 V 186 H 50 Z" fill="url(#bm1-arm)"/>
   </g>
-
-  <!-- Blade 2: Lower-Right Cool Brushed Platinum Folded Wing -->
-  <g transform="translate(5.5, 9.5)">
-    <polygon points="180,74 144,74 127,109 145.5,109" fill="url(#bm1-b2-fold)"/>
-    <polygon points="88,198 162,136 180,74 128,127" fill="url(#bm1-b2-main)"/>
-    <polyline points="180,74 128,127" fill="none" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="1.15"/>
-    <line x1="180" y1="74" x2="162" y2="136" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="0.9"/>
+  <!-- Luminous Ice-Azure Fold Facet -->
+  <g transform="translate(2, 0)">
+    <path d="M 102 112 L 102 153 L 88 130.5 Z" fill="url(#bm1-fold)"/>
   </g>
-  <circle cx="120" cy="120" r="4.4" fill="#E60012" filter="url(#bm1-redglow)"/>
+  <!-- Soaring V Wing -->
+  <g transform="translate(9, 0)">
+    <path d="M 102 112 L 128 154 Q 131.5 159.5 134.5 153.5 L 168 54 H 192 L 149 173 Q 144 186 132 186 H 129 Q 119 186 114 172.3 L 102 153 Z" fill="url(#bm1-v)"/>
+  </g>
     </g>
     <g font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
-      <text x="148" y="42" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#71717A">PRECISION SHEAR</text>
-      <text x="148" y="68" font-size="18" font-weight="700" fill="#09090B">02 // Open Source</text>
-      <text x="148" y="96" font-size="12.5" fill="#3F3F46">Blades glide on 2:1 cut axis</text>
-      <text x="148" y="116" font-size="11.8" fill="#71717A">Exposes optical reticle &amp; spec</text>
-      <!-- Hardware Palette Spec Swatches -->
-      <rect x="148" y="132" width="10" height="10" rx="2" fill="#070709" stroke="#D4D4D8" stroke-width="0.9"/>
-      <rect x="163" y="132" width="10" height="10" rx="2" fill="#FAFAFA" stroke="#D4D4D8" stroke-width="0.9"/>
-      <rect x="178" y="132" width="10" height="10" rx="2" fill="#A1A1AA"/>
-      <rect x="193" y="132" width="10" height="10" rx="2" fill="#D90012"/>
-      <text x="212" y="141" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#71717A">#070709 · #E60012</text>
+      <text x="148" y="42" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#0284C7">MODULAR SPLIT</text>
+      <text x="148" y="68" font-size="18" font-weight="700" fill="#0F172A">02 // Open Source</text>
+      <text x="148" y="96" font-size="12.5" fill="#334155">V wing uncouples cleanly outward</text>
+      <text x="148" y="116" font-size="11.8" fill="#64748B">Composable, open protocol stack</text>
+      <circle cx="153" cy="137" r="4.8" fill="#0B1D4A" stroke="#CBD5E1" stroke-width="0.8"/>
+      <circle cx="168" cy="137" r="4.8" fill="#1D4ED8"/>
+      <circle cx="183" cy="137" r="4.8" fill="#38BDF8"/>
+      <text x="198" y="141" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#64748B">#0B1D4A · #38BDF8</text>
     </g>
   </g>
   <g transform="translate(860, 82)">
-    <rect width="396" height="164" rx="14" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1.2"/>
-    <rect x="16" y="0.5" width="364" height="2.5" rx="1.25" fill="#D90012"/>
+    <rect width="396" height="164" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+    <rect x="16" y="0.5" width="364" height="2.8" rx="1.4" fill="#0B1D4A"/>
     <g transform="translate(18, 26) scale(0.47)">
-      <rect x="2" y="2" width="236" height="236" rx="46" fill="url(#bm2-bg)" stroke="#2A2A32" stroke-width="2.2"/>
+      <rect x="2" y="2" width="236" height="236" rx="48" fill="#FFFFFF" stroke="#DBEAFE" stroke-width="2.2"/>
       
-  <g stroke="#52525B" stroke-opacity="0.88" stroke-width="1.4" stroke-linecap="square" fill="none">
-    <path d="M 42 56 L 42 42 L 56 42"/>
-    <path d="M 184 42 L 198 42 L 198 56"/>
-    <path d="M 42 184 L 42 198 L 56 198"/>
-    <path d="M 184 198 L 198 198 L 198 184"/>
+  <g stroke="#94A3B8" stroke-opacity="0.82" stroke-width="1.3" fill="none">
+    <path d="M 38 42 H 50 M 38 42 V 54 M 202 42 H 190 M 202 42 V 54"/>
+    <path d="M 38 198 H 50 M 38 198 V 186 M 202 198 H 190 M 202 198 V 186"/>
+    <line x1="50" y1="196" x2="192" y2="196" stroke-dasharray="2 4" stroke="#1D4ED8" stroke-opacity="0.5"/>
   </g>
-  <!-- Blade 1: Upper-Left Optical White Folded Wing -->
-  <g transform="translate(3, 2)">
-    <polygon points="60,166 96,166 113,131 94.5,131" fill="url(#bm2-b1-fold)"/>
-    <polygon points="152,42 78,104 60,166 112,113" fill="url(#bm2-b1-main)"/>
-    <polyline points="60,166 112,113" fill="none" stroke="#FFFFFF" stroke-opacity="0.75" stroke-width="1.15"/>
-    <line x1="152" y1="42" x2="78" y2="104" stroke="#FFFFFF" stroke-opacity="0.75" stroke-width="1"/>
+  <!-- K Unified Architectural Spine + Diagonal Sweep (zero seam) -->
+  <g >
+    <path d="M 50 54 H 73 V 113 L 118 54 H 146 L 73 150 V 186 H 50 Z" fill="url(#bm2-arm)"/>
   </g>
-
-  <!-- Blade 2: Lower-Right Cool Brushed Platinum Folded Wing -->
-  <g transform="translate(-3, -2)">
-    <polygon points="180,74 144,74 127,109 145.5,109" fill="url(#bm2-b2-fold)"/>
-    <polygon points="88,198 162,136 180,74 128,127" fill="url(#bm2-b2-main)"/>
-    <polyline points="180,74 128,127" fill="none" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="1.15"/>
-    <line x1="180" y1="74" x2="162" y2="136" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="0.9"/>
+  <!-- Luminous Ice-Azure Fold Facet -->
+  <g >
+    <path d="M 102 112 L 102 153 L 88 130.5 Z" fill="url(#bm2-fold)"/>
   </g>
-  <rect x="115.6" y="115.6" width="8.8" height="8.8" rx="1" fill="#E60012" filter="url(#bm2-redglow)"/>
+  <!-- Soaring V Wing -->
+  <g >
+    <path d="M 102 112 L 128 154 Q 131.5 159.5 134.5 153.5 L 168 54 H 192 L 149 173 Q 144 186 132 186 H 129 Q 119 186 114 172.3 L 102 153 Z" fill="url(#bm2-v)"/>
+  </g>
     </g>
     <g font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
-      <text x="148" y="42" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#D90012">MONOLITH LOCK</text>
-      <text x="148" y="68" font-size="18" font-weight="700" fill="#09090B">03 // Custom Forge</text>
-      <text x="148" y="96" font-size="12.5" fill="#3F3F46">Tight lock · red precision square</text>
-      <text x="148" y="116" font-size="11.8" fill="#71717A">Corner ticks · bespoke builds</text>
-      <!-- Hardware Palette Spec Swatches -->
-      <rect x="148" y="132" width="10" height="10" rx="2" fill="#070709" stroke="#D4D4D8" stroke-width="0.9"/>
-      <rect x="163" y="132" width="10" height="10" rx="2" fill="#FAFAFA" stroke="#D4D4D8" stroke-width="0.9"/>
-      <rect x="178" y="132" width="10" height="10" rx="2" fill="#A1A1AA"/>
-      <rect x="193" y="132" width="10" height="10" rx="2" fill="#D90012"/>
-      <text x="212" y="141" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#71717A">#070709 · #E60012</text>
+      <text x="148" y="42" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#0B1D4A">PRECISION SPEC</text>
+      <text x="148" y="68" font-size="18" font-weight="700" fill="#0F172A">03 // Custom Forge</text>
+      <text x="148" y="96" font-size="12.5" fill="#334155">Locked blueprint · crisp ticks</text>
+      <text x="148" y="116" font-size="11.8" fill="#64748B">Bespoke commercial engineering</text>
+      <circle cx="153" cy="137" r="4.8" fill="#0B1D4A" stroke="#CBD5E1" stroke-width="0.8"/>
+      <circle cx="168" cy="137" r="4.8" fill="#1D4ED8"/>
+      <circle cx="183" cy="137" r="4.8" fill="#38BDF8"/>
+      <text x="198" y="141" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#64748B">#0B1D4A · #38BDF8</text>
     </g>
   </g>
   
-  <g fill="none" stroke="#A1A1AA" stroke-width="1.8" stroke-linecap="square">
+  <g fill="none" stroke="#0284C7" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.75">
     <path d="M 428 158 L 434 164 L 428 170"/>
     <path d="M 846 158 L 852 164 L 846 170"/>
   </g>

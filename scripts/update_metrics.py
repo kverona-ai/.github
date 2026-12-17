@@ -151,13 +151,13 @@ def compute_metrics(raw: dict, today: dt.date, months_spec):
             lang_counter[pl] += 1
     unique_langs = len(lang_counter)
 
-    # Industrial Anodized Monochrome + Surgical Leica Red highlight on Rust core
+    # Harmonized Deep Klein Blue & Ice-Azure Monochrome Palette
     buckets = [
-        ("Rust", lang_counter.get("Rust", 0), "RED", "AI Infra &amp; CLIs", "AI 基础设施 / CLI"),
-        ("TypeScript / JS", lang_counter.get("TypeScript", 0) + lang_counter.get("JavaScript", 0), "T1", "Web, SDKs &amp; Specs", "Web / SDK / 规范"),
-        ("Go", lang_counter.get("Go", 0), "T2", "SaaS &amp; MCP Core", "SaaS / MCP 核心"),
-        ("Swift &amp; Kotlin", lang_counter.get("Swift", 0) + lang_counter.get("Kotlin", 0), "T3", "Native iOS / Android", "原生移动端"),
-        ("Python &amp; Web", sum(v for k, v in lang_counter.items() if k not in ("Rust", "TypeScript", "JavaScript", "Go", "Swift", "Kotlin")), "T4", "ML, Astro &amp; Taps", "AI / 文档 / 分发"),
+        ("Rust", lang_counter.get("Rust", 0), "PRIMARY", "AI Infra &amp; CLIs", "AI 基础设施 / CLI"),
+        ("TypeScript / JS", lang_counter.get("TypeScript", 0) + lang_counter.get("JavaScript", 0), "AZURE", "Web, SDKs &amp; Specs", "Web / SDK / 规范"),
+        ("Go", lang_counter.get("Go", 0), "DEEP", "SaaS &amp; MCP Core", "SaaS / MCP 核心"),
+        ("Swift &amp; Kotlin", lang_counter.get("Swift", 0) + lang_counter.get("Kotlin", 0), "SLATE1", "Native iOS / Android", "原生移动端"),
+        ("Python &amp; Web", sum(v for k, v in lang_counter.items() if k not in ("Rust", "TypeScript", "JavaScript", "Go", "Swift", "Kotlin")), "SLATE2", "ML, Astro &amp; Taps", "AI / 文档 / 分发"),
     ]
     buckets = [b for b in buckets if b[1] > 0]
     total_lang_repos = max(1, sum(b[1] for b in buckets))
@@ -204,30 +204,30 @@ def smooth_path(points):
 def render_growth_svg(m: dict, lang: str, mode: str) -> str:
     light = mode == "light"
     t = {
-        "bg0": "#FFFFFF" if light else "#050507",
-        "bg1": "#F7F7F8" if light else "#0A0A0D",
-        "card": "#FFFFFF" if light else "#0E0E12",
-        "border": "#E4E4E7" if light else "#222228",
-        "border2": "#D4D4D8" if light else "#32323B",
-        "text": "#09090B" if light else "#FAFAFA",
-        "text2": "#3F3F46" if light else "#D4D4D8",
-        "muted": "#71717A" if light else "#8E8E98",
-        "pill": "#F4F4F5" if light else "#141419",
-        "grid": "#E4E4E7" if light else "#1F1F25",
-        "bar": "#E4E4E7" if light else "#191920",
-        "bar_stroke": "#A1A1AA" if light else "#3F3F48",
-        "line0": "#71717A" if light else "#A1A1AA",
-        "line1": "#09090B" if light else "#FAFAFA",
-        "area0": "#09090B" if light else "#FAFAFA",
-        "red": "#D90012" if light else "#E60012",
+        "bg0": "#FFFFFF" if light else "#060A14",
+        "bg1": "#F8FAFC" if light else "#0B1222",
+        "card": "#FFFFFF" if light else "#0E1629",
+        "border": "#E2E8F0" if light else "#1C2944",
+        "border2": "#CBD5E1" if light else "#2B3E63",
+        "text": "#0B1D4A" if light else "#F8FAFC",
+        "text2": "#334155" if light else "#CBD5E1",
+        "muted": "#64748B" if light else "#94A3B8",
+        "pill": "#F1F5F9" if light else "#111E38",
+        "grid": "#E2E8F0" if light else "#192640",
+        "bar": "#EFF6FF" if light else "#132240",
+        "bar_stroke": "#93C5FD" if light else "#2B4A80",
+        "line0": "#0B1D4A" if light else "#60A5FA",
+        "line1": "#1D4ED8" if light else "#3B82F6",
+        "area0": "#2563EB" if light else "#38BDF8",
+        "red": "#0284C7" if light else "#38BDF8",
         "live": "#16A34A" if light else "#22C55E",
-        "silver": "#52525B" if light else "#A1A1AA",
+        "silver": "#1D4ED8" if light else "#60A5FA",
         "swatch": {
-            "RED": "#D90012" if light else "#E60012",
-            "T1": "#18181B" if light else "#FAFAFA",
-            "T2": "#52525B" if light else "#A1A1AA",
-            "T3": "#71717A" if light else "#71717A",
-            "T4": "#A1A1AA" if light else "#45454E",
+            "PRIMARY": "#1D4ED8" if light else "#3B82F6",
+            "AZURE": "#0EA5E9" if light else "#38BDF8",
+            "DEEP": "#0B1D4A" if light else "#93C5FD",
+            "SLATE1": "#475569" if light else "#64748B",
+            "SLATE2": "#94A3B8" if light else "#334155",
         },
     }
     ff = FONT_ZH if lang == "zh" else FONT_EN
