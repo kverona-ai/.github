@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 326" width="1280" height="326" role="img" aria-label="Kverona LLC Core Pillars">
+  <defs>
+    <linearGradient id="pl-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F7F7F8"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="1278" height="324" rx="18" fill="url(#pl-bg)" stroke="#E4E4E7" stroke-width="1.2"/>
+  <g font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif">
+    <text x="28" y="32" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.6" fill="#D90012">■ WHAT WE BUILD · 核心工程矩阵</text>
+    <text x="28" y="58" font-size="19.5" font-weight="700" fill="#09090B">以 AI 基础设施为内核，开源沉淀标准，软件定制直达业务落地</text>
+  </g>
+  
+  <g transform="translate(24, 76)">
+    <rect width="396" height="232" rx="14" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1.2"/>
+    <rect x="16" y="0.5" width="364" height="2.5" rx="1.25" fill="#09090B"/>
+    <g transform="translate(20, 18)">
+      <rect width="44" height="44" rx="10" fill="#F4F4F5" stroke="#D4D4D8" stroke-width="1"/>
+      <circle cx="22" cy="22" r="13" fill="none" stroke="#09090B" stroke-width="1.7"/>
+                           <rect x="19" y="19" width="6" height="6" rx="1" fill="#D90012"/>
+                           <line x1="22" y1="4" x2="22" y2="11" stroke="#09090B" stroke-width="1.7"/>
+                           <line x1="22" y1="33" x2="22" y2="40" stroke="#09090B" stroke-width="1.7"/>
+                           <line x1="4" y1="22" x2="11" y2="22" stroke="#09090B" stroke-width="1.7"/>
+                           <line x1="33" y1="22" x2="40" y2="22" stroke="#09090B" stroke-width="1.7"/>
+    </g>
+    <g font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif">
+      <text x="78" y="34" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#71717A">01 // AI INFRASTRUCTURE</text>
+      <text x="78" y="58" font-size="18" font-weight="700" fill="#09090B">AI 系统与 Agent 基础设施</text>
+      <rect x="21" y="91.5" width="4.5" height="4.5" rx="0.8" fill="#D90012"/><text x="36" y="98" font-size="13.2" fill="#3F3F46">多 Agent 调度层与可插拔指挥官（Hufu）</text><rect x="21" y="117.5" width="4.5" height="4.5" rx="0.8" fill="#D90012"/><text x="36" y="124" font-size="13.2" fill="#3F3F46">AI 编程工作区加密同步与交接（Workroam）</text><rect x="21" y="143.5" width="4.5" height="4.5" rx="0.8" fill="#D90012"/><text x="36" y="150" font-size="13.2" fill="#3F3F46">AI 时代原生 Git 审查工作台（Sluice）</text><rect x="21" y="169.5" width="4.5" height="4.5" rx="0.8" fill="#D90012"/><text x="36" y="176" font-size="13.2" fill="#3F3F46">GEO / SEO / ASO 智能遥测与远程 MCP</text>
+      <rect x="20" y="196" width="52" height="24" rx="5" fill="#F4F4F5" stroke="#D4D4D8" stroke-width="1"/><text x="46.0" y="212" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.8" font-weight="600" fill="#71717A">Rust</text><rect x="79" y="196" width="52" height="24" rx="5" fill="#F4F4F5" stroke="#D4D4D8" stroke-width="1"/><text x="105.0" y="212" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.8" font-weight="600" fill="#71717A">MCP</text><rect x="138" y="196" width="99" height="24" rx="5" fill="#F4F4F5" stroke="#D4D4D8" stroke-width="1"/><text x="187.5" y="212" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.8" font-weight="600" fill="#71717A">Multi-Agent</text><rect x="244" y="196" width="52" height="24" rx="5" fill="#F4F4F5" stroke="#D4D4D8" stroke-width="1"/><text x="270.0" y="212" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.8" font-weight="600" fill="#71717A">LLM</text>
+    </g>
+  </g>
+  <g transform="translate(442, 76)">
+    <rect width="396" height="232" rx="14" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1.2"/>
+    <rect x="16" y="0.5" width="364" height="2.5" rx="1.25" fill="#52525B"/>
+    <g transform="translate(20, 18)">
+      <rect width="44" height="44" rx="10" fill="#F4F4F5" stroke="#D4D4D8" stroke-width="1"/>
+      <polyline points="14,15 7,22 14,29" fill="none" stroke="#09090B" stroke-width="1.9" stroke-linecap="square"/>
+                           <polyline points="30,15 37,22 30,29" fill="none" stroke="#09090B" stroke-width="1.9" stroke-linecap="square"/>
+                           <line x1="25" y1="11" x2="19" y2="33" stroke="#D90012" stroke-width="1.9" stroke-linecap="square"/>
+    </g>
+    <g font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif">
+      <text x="78" y="34" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#71717A">02 // OPEN SOURCE &amp; DATA</text>
+      <text x="78" y="58" font-size="18" font-weight="700" fill="#09090B">开源工具与开放数据规范</text>
+      <rect x="21" y="91.5" width="4.5" height="4.5" rx="0.8" fill="#09090B"/><text x="36" y="98" font-size="13.2" fill="#3F3F46">Apache-2.0 / MIT 友好协议，零厂商锁定</text><rect x="21" y="117.5" width="4.5" height="4.5" rx="0.8" fill="#09090B"/><text x="36" y="124" font-size="13.2" fill="#3F3F46">全平台预编译二进制（Homebrew &amp; Scoop）</text><rect x="21" y="143.5" width="4.5" height="4.5" rx="0.8" fill="#09090B"/><text x="36" y="150" font-size="13.2" fill="#3F3F46">16PF 心理测量开源规范与 TS/Py SDK（Factors16）</text><rect x="21" y="169.5" width="4.5" height="4.5" rx="0.8" fill="#09090B"/><text x="36" y="176" font-size="13.2" fill="#3F3F46">可验证一手行业数据集与算法（ElecPrep）</text>
+      <rect x="20" y="196" width="92" height="24" rx="5" fill="#F4F4F5" stroke="#D4D4D8" stroke-width="1"/><text x="66.0" y="212" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.8" font-weight="600" fill="#71717A">Apache-2.0</text><rect x="119" y="196" width="52" height="24" rx="5" fill="#F4F4F5" stroke="#D4D4D8" stroke-width="1"/><text x="145.0" y="212" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.8" font-weight="600" fill="#71717A">MIT</text><rect x="178" y="196" width="52" height="24" rx="5" fill="#F4F4F5" stroke="#D4D4D8" stroke-width="1"/><text x="204.0" y="212" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.8" font-weight="600" fill="#71717A">PyPI</text><rect x="237" y="196" width="77" height="24" rx="5" fill="#F4F4F5" stroke="#D4D4D8" stroke-width="1"/><text x="275.5" y="212" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.8" font-weight="600" fill="#71717A">Homebrew</text>
+    </g>
+  </g>
+  <g transform="translate(860, 76)">
+    <rect width="396" height="232" rx="14" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1.2"/>
+    <rect x="16" y="0.5" width="364" height="2.5" rx="1.25" fill="#D90012"/>
+    <g transform="translate(20, 18)">
+      <rect width="44" height="44" rx="10" fill="#F4F4F5" stroke="#D4D4D8" stroke-width="1"/>
+      <polygon points="22,6 37,14.5 37,29.5 22,38 7,29.5 7,14.5" fill="none" stroke="#09090B" stroke-width="1.7" stroke-linejoin="miter"/>
+                           <polyline points="7,14.5 22,23 37,14.5" fill="none" stroke="#09090B" stroke-width="1.7"/>
+                           <line x1="22" y1="23" x2="22" y2="38" stroke="#D90012" stroke-width="1.8"/>
+    </g>
+    <g font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif">
+      <text x="78" y="34" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#71717A">03 // CUSTOM SOFTWARE STUDIO</text>
+      <text x="78" y="58" font-size="18" font-weight="700" fill="#09090B">端到端软件定制与 AI 落地</text>
+      <rect x="21" y="91.5" width="4.5" height="4.5" rx="0.8" fill="#D90012"/><text x="36" y="98" font-size="13.2" fill="#3F3F46">Web / 移动应用、SaaS 实施与 API 深度集成</text><rect x="21" y="117.5" width="4.5" height="4.5" rx="0.8" fill="#D90012"/><text x="36" y="124" font-size="13.2" fill="#3F3F46">企业级工作流自动化与 AI 业务流程改造</text><rect x="21" y="143.5" width="4.5" height="4.5" rx="0.8" fill="#D90012"/><text x="36" y="150" font-size="13.2" fill="#3F3F46">透明固定价 / 月度托管 / 里程碑分期合作</text><rect x="21" y="169.5" width="4.5" height="4.5" rx="0.8" fill="#D90012"/><text x="36" y="176" font-size="13.2" fill="#3F3F46">在线 E-SIGN 签约 · Stripe · 实时客户看板</text>
+      <rect x="20" y="196" width="92" height="24" rx="5" fill="#F4F4F5" stroke="#D4D4D8" stroke-width="1"/><text x="66.0" y="212" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.8" font-weight="600" fill="#71717A">Full-Stack</text><rect x="119" y="196" width="55" height="24" rx="5" fill="#F4F4F5" stroke="#D4D4D8" stroke-width="1"/><text x="146.5" y="212" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.8" font-weight="600" fill="#71717A">Go/TS</text><rect x="181" y="196" width="62" height="24" rx="5" fill="#F4F4F5" stroke="#D4D4D8" stroke-width="1"/><text x="212.0" y="212" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.8" font-weight="600" fill="#71717A">Mobile</text><rect x="250" y="196" width="92" height="24" rx="5" fill="#F4F4F5" stroke="#D4D4D8" stroke-width="1"/><text x="296.0" y="212" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.8" font-weight="600" fill="#71717A">kverona.us</text>
+    </g>
+  </g>
+</svg>

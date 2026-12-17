@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 284" width="1280" height="284" role="img" aria-label="Kverona LLC Custom Software Consulting">
+  <defs>
+    <linearGradient id="st-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#050507"/>
+      <stop offset="100%" stop-color="#0A0A0D"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="1278" height="282" rx="18" fill="url(#st-bg)" stroke="#222228" stroke-width="1.2"/>
+  <g font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="28" y="32" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.6" fill="#E60012">■ CUSTOM SOFTWARE &amp; AI CONSULTING · WWW.KVERONA.US</text>
+    <text x="28" y="58" font-size="19.5" font-weight="700" fill="#FAFAFA">Transparent Engineering Engagement — Free Consult &amp; Plan Ideas in 48 Hours</text>
+  </g>
+  
+  <g transform="translate(28, 76)">
+    <rect width="396" height="142" rx="14" fill="#0E0E12" stroke="#222228" stroke-width="1.2"/>
+    <rect x="16" y="0.5" width="364" height="2.5" rx="1.25" fill="#FAFAFA"/>
+    <g font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+      <text x="20" y="30" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.1" fill="#8E8E98">01 // FIXED SCOPE</text>
+      <text x="20" y="56" font-size="18.5" font-weight="700" fill="#FAFAFA">Project-Based</text>
+      <text x="20" y="96" font-size="32" font-weight="800" fill="#FAFAFA">$4,800</text>
+      <text x="162" y="94" font-size="13.5" font-weight="500" fill="#8E8E98">from</text>
+      <text x="20" y="124" font-size="12.5" fill="#D4D4D8">Discovery, architecture, build &amp; launch with fixed scope</text>
+    </g>
+  </g>
+  <g transform="translate(442, 76)">
+    <rect width="396" height="142" rx="14" fill="#0E0E12" stroke="#222228" stroke-width="1.2"/>
+    <rect x="16" y="0.5" width="364" height="2.5" rx="1.25" fill="#A1A1AA"/>
+    <g font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+      <text x="20" y="30" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.1" fill="#8E8E98">02 // RETAINER</text>
+      <text x="20" y="56" font-size="18.5" font-weight="700" fill="#FAFAFA">Monthly Retainer</text>
+      <text x="20" y="96" font-size="32" font-weight="800" fill="#FAFAFA">$1,500</text>
+      <text x="162" y="94" font-size="13.5" font-weight="500" fill="#8E8E98">/ month</text>
+      <text x="20" y="124" font-size="12.5" fill="#D4D4D8">Continuous feature delivery, AI workflows &amp; maintenance</text>
+    </g>
+  </g>
+  <g transform="translate(856, 76)">
+    <rect width="396" height="142" rx="14" fill="#0E0E12" stroke="#222228" stroke-width="1.2"/>
+    <rect x="16" y="0.5" width="364" height="2.5" rx="1.25" fill="#E60012"/>
+    <g font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+      <text x="20" y="30" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.1" fill="#E60012">03 // MILESTONES</text>
+      <text x="20" y="56" font-size="18.5" font-weight="700" fill="#FAFAFA">Milestone Delivery</text>
+      <text x="20" y="96" font-size="32" font-weight="800" fill="#FAFAFA">30 / 40 / 30</text>
+      <text x="212" y="94" font-size="13.5" font-weight="500" fill="#8E8E98">staged</text>
+      <text x="20" y="124" font-size="12.5" fill="#D4D4D8">Spec 30% · Core engineering 40% · Launch 30%</text>
+    </g>
+  </g>
+  
+  <g transform="translate(28, 232)">
+    <rect width="284" height="34" rx="8" fill="#111116" stroke="#222228" stroke-width="1"/>
+    <text x="142.0" y="22" text-anchor="middle" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#D4D4D8">✓ Online E-SIGN Contracts</text>
+  </g>
+  <g transform="translate(326, 232)">
+    <rect width="240" height="34" rx="8" fill="#111116" stroke="#222228" stroke-width="1"/>
+    <text x="120.0" y="22" text-anchor="middle" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#D4D4D8">✓ Stripe Secure Payments</text>
+  </g>
+  <g transform="translate(580, 232)">
+    <rect width="300" height="34" rx="8" fill="#111116" stroke="#222228" stroke-width="1"/>
+    <text x="150.0" y="22" text-anchor="middle" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#D4D4D8">✓ Real-Time Client Portal</text>
+  </g>
+  <g transform="translate(894, 232)">
+    <rect width="358" height="34" rx="8" fill="#111116" stroke="#222228" stroke-width="1"/>
+    <text x="179.0" y="22" text-anchor="middle" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#D4D4D8">✓ Free Consult · support@kverona.llc</text>
+  </g>
+</svg>

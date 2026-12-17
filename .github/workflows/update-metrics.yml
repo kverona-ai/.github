@@ -1,0 +1,40 @@
+name: Update Growth Telemetry SVGs
+
+on:
+  schedule:
+    - cron: "0 2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-metrics:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Regenerate growth telemetry SVGs
+        env:
+          # Optional fine-grained PAT secret ORG_METRICS_TOKEN (read-only org repos)
+          # includes private studio velocity counts; falls back to public repos with GITHUB_TOKEN.
+          ORG_METRICS_TOKEN: ${{ secrets.ORG_METRICS_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_ORG: kverona-ai
+        run: python3 scripts/update_metrics.py
+
+      - name: Commit updated charts if changed
+        run: |
+          if ! git diff --quiet profile/assets/growth-*.svg; then
+            git config user.name "kverona-bot[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add profile/assets/growth-*.svg
+            git commit -m "chore(metrics): refresh live growth telemetry SVGs"
+            git push
+          fi
